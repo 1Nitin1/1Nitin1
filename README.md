@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Nitin Baranwal</h1>
-<h3 align="center">A passionate AI/MLOps + Full stack student Developer from India</h3>
+<h3 align="center">A passionate AI/MLOps + DevOps student Developer from India</h3>
 <hr>
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=1nitin1&label=Profile%20views&color=0e75b6&style=flat" alt="1nitin1" /> </p>
 
